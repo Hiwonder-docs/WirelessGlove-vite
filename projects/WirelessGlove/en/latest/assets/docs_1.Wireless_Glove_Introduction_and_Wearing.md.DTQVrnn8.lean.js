@@ -74,7 +74,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_20,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -88,7 +88,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_21,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),

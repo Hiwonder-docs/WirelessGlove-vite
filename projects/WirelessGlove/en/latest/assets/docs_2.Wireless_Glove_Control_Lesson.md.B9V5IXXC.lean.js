@@ -108,7 +108,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_2,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -122,7 +122,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_3,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -136,7 +136,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_4,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -150,7 +150,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_5,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -164,7 +164,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_6,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -178,7 +178,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_7,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -211,7 +211,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_17,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -225,7 +225,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_18,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -239,7 +239,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_19,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -253,7 +253,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_20,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -267,7 +267,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_21,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -281,7 +281,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_22,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -314,7 +314,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_32,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -328,7 +328,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_33,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -342,7 +342,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_34,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -356,7 +356,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_35,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -370,7 +370,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_36,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -384,7 +384,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_37,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -417,7 +417,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_67,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -431,7 +431,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_68,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -445,7 +445,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_69,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -459,7 +459,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_70,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -473,7 +473,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_71,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
@@ -487,7 +487,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
               height: "308",
               width: "231",
               src: _imports_72,
-              style: { "width": "200px" },
+              style: { "width": "200px", "aspect-ratio": "231 / 308" },
               class: "inline-icon"
             })
           ]),
